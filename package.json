@@ -1,0 +1,18 @@
+{
+  "name": "curso-playwright-automation",
+  "version": "1.0.0",
+  "description": "Repositorio base para el curso de Automatización con Playwright",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "keywords": ["playwright", "testing", "automation", "qa"],
+  "author": "Tu Nombre / RunaID",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0"
+  }
+}
